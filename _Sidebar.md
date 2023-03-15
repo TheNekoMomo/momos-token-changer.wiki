@@ -4,4 +4,4 @@
 ***
 ### [Wildcard Images](./Wildcard-Images-for-Token)
 ### [Token Size via Filename](./Token-Size-via-Filename)
-### [Change Size via HUD](./Change-Size-via-HUD)
+### [Change Size via HUD (todo)](./Change-Size-via-HUD)
