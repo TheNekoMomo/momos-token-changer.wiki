@@ -1,4 +1,3 @@
-## How to Install
 The best way to install the Module is using the [Package Manager](#install-with-package-manager-recommended-way-to-install).
 
 ### Install with Package Manager ![Recommended Way to Install](https://img.shields.io/badge/-Recommended%20Way-blue)
