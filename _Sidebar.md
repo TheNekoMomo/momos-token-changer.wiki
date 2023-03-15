@@ -1,4 +1,6 @@
-### [Home](https://github.com/TheNekoMomo/Momos-Token-Changer)
+### [Code](https://github.com/TheNekoMomo/Momos-Token-Changer)
+### [Issues](https://github.com/TheNekoMomo/Momos-Token-Changer/issues)
+### [Wiki Home](https://github.com/TheNekoMomo/Momos-Token-Changer/wiki)
 ***
 ### [How to Install](./How-to-Install)
 ***
